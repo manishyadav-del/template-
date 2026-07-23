@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aphrodite — Modern Ethereal Luxury Wellness & Intimate Sculptures</title>
+  <meta name="description" content="Discover Aphrodite's luxury collection of body-safe adult wellness wands, intimate elixirs, and couple's harmony sculptures. 100% discreet packaging and premium design.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       18+ AGE VERIFICATION MODAL
+       ========================================== -->
+  <div class="age-modal-overlay" id="ageModalOverlay">
+    <div class="age-modal-box">
+      <div class="age-modal-logo">
+        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        APHRODITE
+      </div>
+      <h2 class="age-modal-title">Welcome to Aphrodite</h2>
+      <p class="age-modal-desc">
+        You are entering an exclusive sanctuary of adult intimate wellness, body-safe luxury sculptures, and sensual elixirs. Please confirm that you are at least 18 years of age.
+      </p>
+
+      <div class="age-btn-group">
+        <button class="btn btn-primary" id="ageConfirmBtn">I am 18 or Older — Enter</button>
+        <button class="btn btn-outline" id="ageExitBtn">Exit Site</button>
+      </div>
+
+      <div class="age-discreet-note">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 15v2m0 4h.01M5.07 19A9 9 0 1118.93 5.07 9 9 0 015.07 19z"/></svg>
+        100% Plain Unbranded Outer Packaging Guaranteed
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <svg width="24" height="24" fill="none" stroke="var(--color-rose-gold)" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z"/></svg>
+        APHRODITE <span>WELLNESS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#catalog" class="nav-link active">Best Sellers</a></li>
+        <li><a href="#couples" class="nav-link">Couple's Harmony</a></li>
+        <li><a href="#wellness" class="nav-link">Body Safety & Care</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon" id="searchBtn" title="Search">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+
+        <div class="cart-btn-wrap">
+          <button class="btn-icon" id="cartTrigger" title="Discreet Cart">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          </button>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </div>
+
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-subtitle">
+          <span class="badge badge-gold">Divine Intimate Luxury</span>
+          <span style="color: var(--color-muted-lavender); font-size: 0.85rem;">100% Plain Shipping</span>
+        </div>
+
+        <h1 class="hero-title">
+          Sensual Sculptures for <em>Divine Pleasure</em> & Self-Love
+        </h1>
+
+        <p class="hero-description">
+          Elevate your intimate rituals with medical-grade silicone wands, botanical oils, and couple's harmony devices crafted in deep plum velvet aesthetic and rose gold finishes.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">
+            Explore Collection
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#discreet" class="btn btn-outline">Our Privacy Promise</a>
+        </div>
+
+        <div class="hero-features">
+          <div class="hero-feature-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 15v2m0 4h.01M5.07 19A9 9 0 1118.93 5.07 9 9 0 015.07 19z"/></svg>
+            100% Plain Box Delivery
+          </div>
+          <div class="hero-feature-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Medical-Grade Silicone
+          </div>
+          <div class="hero-feature-item">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            Whisper Quiet Motors
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DISCREET PRIVACY BAR
+       ========================================== -->
+  <section class="privacy-bar" id="discreet">
+    <div class="container">
+      <div class="privacy-grid">
+        <div class="privacy-item">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          <div>
+            <h4>Plain Box Guarantee</h4>
+            <p>No logos or product names on outer box</p>
+          </div>
+        </div>
+
+        <div class="privacy-item">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <div>
+            <h4>Discrete Billing Name</h4>
+            <p>Appears discreetly as "AV-Wellness Ltd" on statements</p>
+          </div>
+        </div>
+
+        <div class="privacy-item">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <div>
+            <h4>100% Body Safe</h4>
+            <p>Phthalate-free medical grade materials</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CATEGORY SHOWCASE
+       ========================================== -->
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-gold">Curated Categories</span>
+        <h2 class="section-title">Designed for Every Rhythm</h2>
+        <p class="section-desc">From solitary bliss to harmonious couple play, explore our sculpted wellness collection.</p>
+      </div>
+
+      <div class="category-grid">
+        <div class="category-card" onclick="document.querySelector('[data-filter=\'solo\']').click(); window.location.href='#catalog';">
+          <img src="assets/wand.png" alt="Solo Pleasure Sculptures">
+          <div class="category-overlay">
+            <span class="category-count">12 Sculptures</span>
+            <h3 class="category-name">Solo Pleasure Sculptures</h3>
+          </div>
+        </div>
+
+        <div class="category-card" onclick="document.querySelector('[data-filter=\'couples\']').click(); window.location.href='#catalog';">
+          <img src="assets/ring.png" alt="Couple's Harmony">
+          <div class="category-overlay">
+            <span class="category-count">8 Devices</span>
+            <h3 class="category-name">Couple’s Harmony</h3>
+          </div>
+        </div>
+
+        <div class="category-card" onclick="document.querySelector('[data-filter=\'oils\']').click(); window.location.href='#catalog';">
+          <img src="assets/oil.png" alt="Wellness & Oils">
+          <div class="category-overlay">
+            <span class="category-count">15 Formulas</span>
+            <h3 class="category-name">Botanicals & Massage Elixirs</h3>
+          </div>
+        </div>
+
+        <div class="category-card" onclick="document.querySelector('[data-filter=\'silk\']').click(); window.location.href='#catalog';">
+          <img src="assets/silk.png" alt="Sensory & Silk">
+          <div class="category-overlay">
+            <span class="category-count">6 Accessories</span>
+            <h3 class="category-name">Mulberry Silk & Sensory</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PRODUCT CATALOG & FILTERING
+       ========================================== -->
+  <section class="section" id="catalog" style="background: rgba(29, 10, 36, 0.4);">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-gold">The Aphrodite Collection</span>
+        <h2 class="section-title">Explore Best Selling Sculptures</h2>
+        <p class="section-desc">Click any sculpture for detailed specifications, waterproof rating, and noise metrics.</p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All Products</button>
+          <button class="filter-tab" data-filter="solo">Solo Sculptures</button>
+          <button class="filter-tab" data-filter="couples">Couple’s Harmony</button>
+          <button class="filter-tab" data-filter="oils">Botanical Elixirs</button>
+          <button class="filter-tab" data-filter="silk">Sensory Silk</button>
+        </div>
+
+        <div class="sort-select-wrap">
+          <label for="sortSelect">Sort By:</label>
+          <select id="sortSelect" class="sort-select">
+            <option value="popular">Featured Popularity</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Javascript renders products dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       BODY-SAFETY & CARE BANNER
+       ========================================== -->
+  <section class="section" id="wellness">
+    <div class="container">
+      <div class="wellness-banner">
+        <div class="wellness-content">
+          <span class="badge badge-gold" style="margin-bottom:1rem;">The Aphrodite Quality Standard</span>
+          <h3 class="font-serif">Body-Safe Engineering & Discreet Perfection</h3>
+          <p>
+            Your body deserves the absolute purest materials. Every Aphrodite wand and ring is sculpted from non-porous 100% medical-grade silicone, entirely free of phthalates, BPA, and latex.
+          </p>
+
+          <ul class="wellness-list">
+            <li class="wellness-list-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              IPX7 Waterproof — Fully submersible for shower or bath rituals
+            </li>
+            <li class="wellness-list-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Whisper Motor Acoustics (< 35 Decibels sound level)
+            </li>
+            <li class="wellness-list-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Magnetic USB Quick-Charge with Travel Lock Safety
+            </li>
+          </ul>
+
+          <a href="#catalog" class="btn btn-primary">Shop Body-Safe Collection</a>
+        </div>
+
+        <div class="wellness-img-wrap">
+          <img src="assets/wand.png" alt="Medical Grade Silicone Craftsmanship">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CUSTOMER TESTIMONIALS
+       ========================================== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-gold">Verified Experiences</span>
+        <h2 class="section-title">Whispered Praises</h2>
+        <p class="section-desc">Read real reviews from our community of self-love and couples harmony enthusiasts.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            "The Aphrodite Wand is unlike anything else. The rose gold trim looks like a luxury modern sculpture on my nightstand, and the quiet motor is incredible."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">E</div>
+            <div class="author-info">
+              <h4>Elena V.</h4>
+              <p>Verified Buyer • New York</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            "I was nervous about delivery, but the package arrived in a completely plain brown box with zero branding. The couple's ring saved our date nights!"
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <h4>Marcus & Chloe</h4>
+              <p>Verified Buyer • London</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            "The botanical rose elixir smells intoxicating without being heavy. The glass dropper feels so high-end. Aphrodite sets the bar for adult wellness."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div class="author-info">
+              <h4>Sophia R.</h4>
+              <p>Verified Buyer • Paris</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       NEWSLETTER & PRIVACY
+       ========================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="newsletter-box">
+        <span class="badge badge-discreet" style="margin-bottom:0.8rem;">Private & Confidential</span>
+        <h3>Join the Aphrodite Secret Circle</h3>
+        <p>Subscribe to receive confidential invitations to secret flash sales, intimate wellness guides, and new sculpture drops.</p>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" class="newsletter-input" placeholder="Enter your private email address..." required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <svg width="24" height="24" fill="none" stroke="var(--color-rose-gold)" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L15 8L21 9L17 14L18 20L12 17L6 20L7 14L3 9L9 8L12 2Z"/></svg>
+            APHRODITE
+          </a>
+          <p>
+            A modern sanctuary for luxury intimate wellness, body-safe materials, and divine self-pleasure. Designed with discrete elegance.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog">Solo Sculptures</a></li>
+            <li><a href="#catalog">Couple's Devices</a></li>
+            <li><a href="#catalog">Botanical Oils & Elixirs</a></li>
+            <li><a href="#catalog">Sensory Silk & Velvet</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Discreet Service</h4>
+          <ul class="footer-links">
+            <li><a href="#discreet">Plain Outer Box Guarantee</a></li>
+            <li><a href="#discreet">Discreet Statement Billing</a></li>
+            <li><a href="#wellness">1-Year Warranty</a></li>
+            <li><a href="#wellness">Body-Safety Guide</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="#">Track Order (Discreet)</a></li>
+            <li><a href="#">Cleaning & Hygiene Guide</a></li>
+            <li><a href="#">FAQ & Support</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Aphrodite Intimates & Wellness. All rights reserved. 18+ Only.</p>
+        <p>100% Encrypted SSL Checkout • Discreet Statement Billing</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SLIDE-OUT DISCREET CART DRAWER
+       ========================================== -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Discreet Cart</h3>
+        <button class="btn-icon" id="cartCloseBtn">✕</button>
+      </div>
+
+      <div class="cart-body" id="cartBody">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal:</span>
+          <span id="cartSubtotalAmount">$0.00</span>
+        </div>
+        <div class="cart-shipping-note">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+          Eligible for Free Plain Box Express Shipping
+        </div>
+        <button class="btn btn-primary" style="width:100%;" onclick="alert('Proceeding to 256-bit Encrypted Discreet Checkout...');">
+          Proceed to Discreet Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       QUICK VIEW PRODUCT MODAL
+       ========================================== -->
+  <div class="quickview-modal-overlay" id="quickViewOverlay">
+    <div class="quickview-modal-box" id="quickViewContent">
+      <!-- Rendered dynamically by JS -->
+    </div>
+  </div>
+
+  <!-- JavaScript App Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
